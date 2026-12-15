@@ -2,8 +2,8 @@
 marp: true
 theme: default
 paginate: true
-header: "FORCE VibeCode Hackathon 2026"
-footer: "Source Grounded Presentation"
+# header: "FORCE VibeCode Hackathon 2026"
+#footer: "Source Grounded Presentation"
 style: |
   section {
     background-color: #0d1117;
@@ -28,21 +28,21 @@ style: |
 ---
 
 # FORCE VibeCode Hackathon 2026
-### Vibecoding Geoscience on the Norwegian Continental Shelf
+### The 4th edition
 
 ---
 
-## Hackathon Overview & Introduction
+## Hackathon Overview
 
-- **Event:** 4th edition of the FORCE Consortium Hackathon
 - **Theme:** Vibecoding geoscience — exploring how domain experts and AI coding agents collaborate
 - **Dates:** 18–20 November 2026
 - **Venue:** Havtil Conference Centre in Stavanger, Norway
 - **Participants:** more than 48 participants
+    - We formed 17 teams / projects
 
 ---
 
-## Practicalities
+## Hackathon Overview - cont.
 
 - **Team:** Coordinated by Peter Bormann (ConocoPhillips Norway), Ciprian-Teodor Panaitescu (Equinor), Lukas Mosser (AkerBP), Bjørn Atle Vorland & Majid Hajian (Microsoft Azure/Foundry), Linn Smerud (SODIR / Sokkeldirektoratet), and Matt Hall (Equinor)
   - Official custom beers brewed by P. Bormann served at pre-event
@@ -52,7 +52,7 @@ style: |
 - **Final presentations:** 4-minute presentations with no Q&A
 
 ---
-
+<!---
 ## Datasets
 
 - **[Sodir](https://www.sodir.no/) open data:** fields, wellbores, production and survey data from the NCS
@@ -64,11 +64,12 @@ style: |
 - **KSAT:** 2.1 GB of SAR imagery for North Sea oil seep detection
 
 ---
-
+-->
 ## AI / IDE tool - Jack (https://getjack.dev/)
 
-- **Idea:** an agentic harness layer that connects AI coding apps so agents can be used as one working environment rather than isolated tools.
-- **Why:** lowers the technical barrier so domain experts without coding background can direct coding agents.
+- **What:** Jack Runtime, a free MCP server + local daemon that lets one coding agent orchestrate the others
+- **How:** `jack run <harness>` (eg. GitHub Copilot) gives you tools like `spawn`, `send`, `events` and a shared task board
+- **Why:** lowers the technical barrier for domain experts without coding skills
 ![width:800px](image_jack.png)
 
 ---
